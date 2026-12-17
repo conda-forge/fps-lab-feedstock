@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.11.7"
+  version: "0.11.8"
 
 package:
   name: fps-lab
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-lab/fps_lab-${{ version }}.tar.gz
-    sha256: d12764118c686ed9c4f5c34844e92acf6dcf26aaae133588151fa4c0b2802933
+    sha256: 8f9da3471f800d3c59412a1e65cb92519e5048c6b5178c923d97e6b03aabe29d
 
 build:
   noarch: python
